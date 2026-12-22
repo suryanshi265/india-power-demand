@@ -1,0 +1,44 @@
+{
+  "train": "2016-01-26 to 2024-12-31",
+  "test": "2025-01-01 to 2026-11-30",
+  "delhi_pct_per_degC_feels_like": 3.67,
+  "delhi_corr": {
+    "max_temp": 0.54,
+    "feels_like": 0.91
+  },
+  "india_pct_per_degC_feels_like": 1.16,
+  "india_corr": {
+    "max_temp": 0.32,
+    "feels_like": 0.56
+  },
+  "lockdown_april2020_vs_2019_%": -24.0,
+  "calendar_effects_%": {
+    "Sunday": -3.3,
+    "Saturday": -0.2,
+    "Holi": -8.7,
+    "Diwali": -7.9,
+    "Independence Day": -5.0
+  },
+  "forecast_drivers_%": {
+    "Recent demand (lags)": 30.0,
+    "Weather": 37.0,
+    "Calendar & festivals": 33.0
+  },
+  "scores": [
+    {
+      "model": "Gradient boosting",
+      "MAPE_%": 3.17,
+      "MAPE_summer_%": 3.22
+    },
+    {
+      "model": "Linear regression",
+      "MAPE_%": 3.21,
+      "MAPE_summer_%": 3.96
+    },
+    {
+      "model": "Same day last week",
+      "MAPE_%": 3.92,
+      "MAPE_summer_%": 5.28
+    }
+  ]
+}
